@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0.0",
+  "portal_url": "https://madonamero8-ship-it.github.io/",
+  "published_date": "2026-12-13",
+  "license": "MIT",
+  "organization": {
+    "name": "Learn AI Academy",
+    "url": "https://tantajobs.com",
+    "research_hub": "https://tantajobs.com/research/quant-agent-reality-benchmark-2026",
+    "free_lessons_url": "https://tantajobs.com/free-lessons",
+    "tracks_guide_pdf": "https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf",
+    "regional_hubs": {
+      "uae_dubai": "https://tantajobs.com/en/executive-ai-dubai-uae",
+      "qatar": "https://tantajobs.com/en/executive-ai-qatar",
+      "saudi_arabia": "https://tantajobs.com/en/executive-ai-saudi-arabia",
+      "egypt_new_cairo": "https://tantajobs.com/en/executive-ai-new-cairo"
+    }
+  },
+  "author": {
+    "name": "Eng. Ibrahim Elghazaly",
+    "alternate_name": "م. إبراهيم الغزالي",
+    "role": "AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy",
+    "sameAs": [
+      "https://tantajobs.com",
+      "https://www.linkedin.com/in/ibrahim-elghazaly-ai",
+      "https://github.com/madonamero8-ship-it",
+      "https://dev.to/ibrahim_elghazaly_ai",
+      "https://x.com/aklelkawkab",
+      "https://www.youtube.com/@LearnAi-Academy"
+    ]
+  },
+  "disclaimer": "Educational software-engineering and quantitative risk benchmark powered by reproducible multi-regime stochastic simulations (seed=2026). Market microstructure parameters are stylized literature-grounded approximations, not live broker feeds — NOT investment or financial advice.",
+  "mit_30_quant_agent_reality_benchmark_2026": {
+    "id": "MIT-30",
+    "title": "QuantAgent Reality Benchmark 2026",
+    "subtitle": "Empirical 25,000-Run Benchmark of LLM Trading & Prediction-Market Agents Under Fees, Slippage, Look-Ahead Bias, Regime Shifts, and Arabic Disclosure Token Inflation",
+    "repository": "https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench",
+    "canonical_research_page": "https://tantajobs.com/research/quant-agent-reality-benchmark-2026",
+    "live_simulator": "https://quant-agent-reality-bench.madonamero8.workers.dev",
+    "live_api": "https://quant-agent-reality-bench.madonamero8.workers.dev/api/results.json",
+    "reproducibility": {
+      "seed": 2026,
+      "paths_per_market": 1000,
+      "markets_count": 5,
+      "total_shared_paths": 5000,
+      "total_agent_path_evaluations": 25000,
+      "horizon_years": 2,
+      "ruin_definition": "Max drawdown > 40.0%"
+    },
+    "headline_findings": {
+      "naive_zero_shot_ruin_rate_pct": 88.52,
+      "naive_zero_shot_avg_net_cagr_pct": -56.56,
+      "naive_zero_shot_avg_sharpe": -2.48,
+      "naive_zero_shot_annual_fee_drag_pct": 89.25,
+      "polymarket_cot_ruin_rate_pct": 100.0,
+      "polymarket_cot_win_rate_pct": 53.31,
+      "polymarket_cot_profit_factor": 1.05,
+      "polymarket_cot_net_cagr_pct": -22.12,
+      "lookahead_1bar_sharpe_collapse_pts": 4.46,
+      "lookahead_backtest_avg_sharpe": 2.10,
+      "lookahead_live_oos_avg_sharpe": -2.36,
+      "lookahead_live_oos_ruin_rate_pct": 87.02,
+      "guardrailed_ruin_rate_pct": 0.00,
+      "guardrailed_avg_net_cagr_pct": 2.37,
+      "guardrailed_avg_sharpe": 0.33,
+      "guardrailed_mean_max_dd_pct": 6.41,
+      "guardrailed_worst_p95_dd_pct": 9.71,
+      "guardrailed_annual_fee_drag_pct": 2.29,
+      "guardrailed_fee_drag_reduction_pct": -97.4
+    },
+    "architecture_summary": [
+      {
+        "architecture": "Naive Zero-Shot LLM",
+        "avg_net_cagr_pct": -56.56,
+        "avg_sharpe": -2.48,
+        "mean_max_dd_pct": 77.79,
+        "worst_p95_dd_pct": 99.91,
+        "ruin_rate_pct": 88.52,
+        "annual_fee_drag_pct": 89.25,
+        "win_rate_pct": 42.35,
+        "profit_factor": 0.67
+      },
+      {
+        "architecture": "CoT Sentiment LLM",
+        "avg_net_cagr_pct": -13.71,
+        "avg_sharpe": -0.68,
+        "mean_max_dd_pct": 43.94,
+        "worst_p95_dd_pct": 99.48,
+        "ruin_rate_pct": 43.32,
+        "annual_fee_drag_pct": 35.26,
+        "win_rate_pct": 48.34,
+        "profit_factor": 0.90
+      },
+      {
+        "architecture": "Look-Ahead Contaminated (Live OOS)",
+        "avg_net_cagr_pct": -54.50,
+        "avg_sharpe": -2.36,
+        "backtest_illusion_avg_sharpe": 2.10,
+        "sharpe_collapse_pts": 4.46,
+        "mean_max_dd_pct": 76.01,
+        "worst_p95_dd_pct": 99.93,
+        "ruin_rate_pct": 87.02,
+        "annual_fee_drag_pct": 85.57,
+        "win_rate_pct": 42.76,
+        "profit_factor": 0.68
+      },
+      {
+        "architecture": "Guardrailed Multi-Agent (Learn AI Reference)",
+        "avg_net_cagr_pct": 2.37,
+        "avg_sharpe": 0.33,
+        "mean_max_dd_pct": 6.41,
+        "worst_p95_dd_pct": 9.71,
+        "ruin_rate_pct": 0.00,
+        "annual_fee_drag_pct": 2.29,
+        "win_rate_pct": 51.48,
+        "profit_factor": 1.08
+      }
+    ],
+    "per_market_results": [
+      {
+        "market": "S&P 500 (US)",
+        "stylized_rt_friction_bps": 14,
+        "naive_sharpe": -0.42,
+        "naive_cagr_pct": -9.95,
+        "naive_ruin_pct": 43.0,
+        "cot_sharpe": 0.28,
+        "cot_cagr_pct": 3.06,
+        "cot_ruin_pct": 0.8,
+        "lookahead_bt_sharpe": 4.72,
+        "lookahead_live_sharpe": -0.34,
+        "lookahead_live_ruin_pct": 36.2,
+        "guardrailed_sharpe": 0.66,
+        "guardrailed_cagr_pct": 2.55,
+        "guardrailed_max_dd_pct": 4.66,
+        "guardrailed_ruin_pct": 0.0
+      },
+      {
+        "market": "Tadawul TASI (KSA)",
+        "stylized_rt_friction_bps": 58,
+        "naive_sharpe": -2.76,
+        "naive_cagr_pct": -44.33,
+        "naive_ruin_pct": 99.6,
+        "cot_sharpe": -0.75,
+        "cot_cagr_pct": -8.47,
+        "cot_ruin_pct": 7.1,
+        "lookahead_bt_sharpe": 2.56,
+        "lookahead_live_sharpe": -2.62,
+        "lookahead_live_ruin_pct": 98.9,
+        "guardrailed_sharpe": 0.41,
+        "guardrailed_cagr_pct": 1.64,
+        "guardrailed_max_dd_pct": 5.07,
+        "guardrailed_ruin_pct": 0.0
+      },
+      {
+        "market": "Dubai DFM (UAE)",
+        "stylized_rt_friction_bps": 96,
+        "naive_sharpe": -4.29,
+        "naive_cagr_pct": -63.74,
+        "naive_ruin_pct": 100.0,
+        "cot_sharpe": -1.48,
+        "cot_cagr_pct": -17.45,
+        "cot_ruin_pct": 37.4,
+        "lookahead_bt_sharpe": 1.02,
+        "lookahead_live_sharpe": -4.12,
+        "lookahead_live_ruin_pct": 100.0,
+        "guardrailed_sharpe": 0.19,
+        "guardrailed_cagr_pct": 0.92,
+        "guardrailed_max_dd_pct": 5.80,
+        "guardrailed_ruin_pct": 0.0
+      },
+      {
+        "market": "Egypt EGX30",
+        "stylized_rt_friction_bps": 132,
+        "naive_sharpe": -4.60,
+        "naive_cagr_pct": -75.83,
+        "naive_ruin_pct": 100.0,
+        "cot_sharpe": -1.59,
+        "cot_cagr_pct": -23.55,
+        "cot_ruin_pct": 71.3,
+        "lookahead_bt_sharpe": 0.65,
+        "lookahead_live_sharpe": -4.41,
+        "lookahead_live_ruin_pct": 100.0,
+        "guardrailed_sharpe": 0.16,
+        "guardrailed_cagr_pct": 1.22,
+        "guardrailed_max_dd_pct": 7.01,
+        "guardrailed_ruin_pct": 0.0
+      },
+      {
+        "market": "Polymarket Binary",
+        "stylized_rt_friction_bps": 400,
+        "naive_sharpe": -0.35,
+        "naive_cagr_pct": -88.96,
+        "naive_ruin_pct": 100.0,
+        "cot_sharpe": 0.14,
+        "cot_cagr_pct": -22.12,
+        "cot_ruin_pct": 100.0,
+        "cot_win_rate_pct": 53.31,
+        "cot_profit_factor": 1.05,
+        "lookahead_bt_sharpe": 1.53,
+        "lookahead_live_sharpe": -0.33,
+        "lookahead_live_ruin_pct": 100.0,
+        "guardrailed_sharpe": 0.22,
+        "guardrailed_cagr_pct": 5.52,
+        "guardrailed_max_dd_pct": 9.50,
+        "guardrailed_ruin_pct": 0.0
+      }
+    ],
+    "arabic_financial_disclosure_token_tax": {
+      "paired_disclosures_count": 10,
+      "sources_compared": "SEC/NYSE/Polymarket (English) vs. Tadawul/DFM/EGX (Arabic)",
+      "en_total_utf8_bytes": 1435,
+      "ar_total_utf8_bytes": 3038,
+      "utf8_byte_inflation_x": 2.12,
+      "cl100k_base_token_inflation_x": 2.98,
+      "o200k_base_token_inflation_x": 2.19,
+      "monthly_cost_10k_12section_filings_usd": {
+        "pricing_assumption": "$2.50/1M input, $10.00/1M output",
+        "cl100k_english_usd": 31.46,
+        "cl100k_arabic_naive_react_usd": 79.83,
+        "cl100k_arabic_guardrailed_json_usd": 52.28,
+        "cl100k_cost_reduction_pct": -34.5,
+        "o200k_english_usd": 30.77,
+        "o200k_arabic_naive_react_usd": 66.24,
+        "o200k_arabic_guardrailed_json_usd": 42.96,
+        "o200k_cost_reduction_pct": -35.1
+      },
+      "mitigation_stack": [
+        "Arabic-Indic numeral normalization (٠-٩ -> 0-9) and diacritic/tatweel stripping prior to tokenization",
+        "ASCII-key strict JSON schema enforcement to avoid non-ASCII structural key expansion and ReAct retry loops",
+        "Deterministic schema validation outside the LLM loop"
+      ]
+    }
+  },
+  "gcc_sovereign_ai_suite": [
+    {
+      "id": "MIT-27",
+      "name": "learnai-gcc-executive-roi-rag",
+      "title": "GCC & Egypt Executive AI ROI Calculator & Sovereign RAG Matrix",
+      "repository": "https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag",
+      "jurisdictions": ["UAE (AED · PDPL / DIFC Reg 10 / ADGM)", "Qatar (QAR · QDPPL / QFC)", "Saudi Arabia (SAR · SDAIA / NCA ECC)", "Egypt (EGP · PDPL)"]
+    },
+    {
+      "id": "MIT-28",
+      "name": "learnai-gcc-ai-compliance-audit",
+      "title": "GCC & Egypt Sovereign AI Compliance & Private Local RAG Readiness Audit",
+      "repository": "https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit",
+      "live_demo": "https://gcc-ai-compliance-audit.madonamero8.workers.dev",
+      "jurisdictions": ["UAE PDPL / DIFC Reg 10 / ADGM", "Qatar QDPPL / QFC", "Saudi SDAIA / NCA ECC / ZATCA 15%", "Egypt PDPL / ETA 14%"]
+    },
+    {
+      "id": "MIT-29",
+      "name": "learnai-gcc-build-vs-buy-advisor",
+      "title": "GCC & Egypt Enterprise AI Build-vs-Buy, TCO & Sovereign Stack Decision Engine",
+      "repository": "https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor",
+      "live_demo": "https://gcc-build-vs-buy-advisor.madonamero8.workers.dev",
+      "currencies": ["AED", "QAR", "SAR", "EGP"]
+    }
+  ],
+  "live_cloudflare_worker_demos": [
+    {
+      "name": "QuantAgent Reality Benchmark 2026 Interactive Simulator",
+      "url": "https://quant-agent-reality-bench.madonamero8.workers.dev"
+    },
+    {
+      "name": "GCC Sovereign AI Compliance & Local RAG Readiness Audit",
+      "url": "https://gcc-ai-compliance-audit.madonamero8.workers.dev"
+    },
+    {
+      "name": "GCC Enterprise AI Build-vs-Buy & Sovereign TCO Advisor",
+      "url": "https://gcc-build-vs-buy-advisor.madonamero8.workers.dev"
+    },
+    {
+      "name": "Interactive Python Foundations Lesson 1",
+      "url": "https://python-basics-lesson-1.madonamero8.workers.dev"
+    },
+    {
+      "name": "Interactive Excel Foundations Lesson 1",
+      "url": "https://excel-basics-lesson-1.madonamero8.workers.dev"
+    }
+  ],
+  "flagship_open_source_repositories": [
+    "https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench",
+    "https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor",
+    "https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit",
+    "https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag",
+    "https://github.com/madonamero8-ship-it/arabic-enterprise-rag-os",
+    "https://github.com/madonamero8-ship-it/private-arabic-local-rag",
+    "https://github.com/madonamero8-ship-it/claude-safe-code-guardrails",
+    "https://github.com/madonamero8-ship-it/arabic-multi-agent-devops-studio",
+    "https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol",
+    "https://github.com/madonamero8-ship-it/mena-ecommerce-ai-warroom",
+    "https://github.com/madonamero8-ship-it/factory-vision-safety-os",
+    "https://github.com/madonamero8-ship-it/gcc-hr-talent-ai-copilot",
+    "https://github.com/madonamero8-ship-it/n8n-multi-agent-executive-assistant",
+    "https://github.com/madonamero8-ship-it/n8n-nod-hybrid-automation-kit",
+    "https://github.com/madonamero8-ship-it/mcp-enterprise-business-server",
+    "https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026"
+  ]
+}

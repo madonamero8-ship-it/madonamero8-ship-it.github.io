@@ -1,0 +1,67 @@
+# Learn AI Academy — Open-Source AI Benchmarks & Research Portal (Eng. Ibrahim Elghazaly)
+
+> Official open-source AI engineering research, reproducible empirical benchmarks, and MENA/GCC sovereign AI infrastructure catalog by Eng. Ibrahim Elghazaly (AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy, https://tantajobs.com).
+
+> Disclaimer: All quantitative agent benchmarks on this portal are educational software-engineering and risk-modeling benchmarks powered by reproducible multi-regime stochastic simulations (`seed=2026`), not live broker feeds and NOT investment or financial advice.
+
+## Machine-Readable Research Data
+- Portal Home: https://madonamero8-ship-it.github.io/
+- Canonical JSON Dataset: https://madonamero8-ship-it.github.io/benchmarks.json
+- XML Sitemap: https://madonamero8-ship-it.github.io/sitemap.xml
+
+## MIT #30 — QuantAgent Reality Benchmark 2026 (25,000 Seeded Runs)
+- Canonical Research Hub: https://tantajobs.com/research/quant-agent-reality-benchmark-2026
+- GitHub Repository (MIT): https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench
+- Live Interactive Simulator: https://quant-agent-reality-bench.madonamero8.workers.dev
+- Markets Benchmarked (`seed=2026`, 1,000 paths/market, 2-year walk-forward): S&P 500 (14 bps), Saudi Tadawul TASI (58 bps), Dubai DFM (96 bps), Egypt EGX30 (132 bps), Polymarket Binary (400 bps).
+
+### Headline Verified Findings
+- **Naive Zero-Shot LLM Ruin:** `88.52%` catastrophic ruin (`>40%` DD), `-56.56%` avg Net CAGR, `-2.48` avg Sharpe, `89.25%/yr` fee & slippage drag.
+- **Polymarket CoT Variance Ruin:** `100.0%` ruin despite `53.31%` win rate and `1.05` profit factor (`-22.12%` Net CAGR under fixed 15% sizing and 400 bps CLOB round-trip friction).
+- **1-Bar Look-Ahead Bias Collapse:** `4.46`-point Sharpe collapse from `+2.10` average backtest Sharpe (peaking at `+4.72` on S&P 500 and `+2.56` on Tadawul TASI) to `-2.36` causal live out-of-sample Sharpe (`87.02%` live ruin).
+- **Deterministic Multi-Agent Guardrails (Learn AI Reference):** `0.00%` ruin across all 5 markets (`+2.37%` avg Net CAGR, `+0.33` avg Sharpe, `6.41%` mean Max DD, `9.71%` worst 95th-pct DD), cutting annual fee drag by `-97.4%` (`89.25%` -> `2.29%`) via strict JSON thesis extraction, Transaction-Cost Hurdle Filter, `0.25x` Fractional Kelly Sizing, Causal Volatility/ATR Throttle, Walk-Forward OOS Gate, and CPPI-Cushioned Hard 10% Drawdown Circuit-Breaker.
+- **Arabic Financial Disclosure Token & JSON-Retry Tax:** Across 10 paired English (SEC/NYSE/Polymarket) vs. Arabic (Tadawul/DFM/EGX) disclosures: `2.12x` exact UTF-8 byte inflation (`1,435` EN vs. `3,038` AR bytes), `2.98x` `cl100k_base` and `2.19x` `o200k_base` BPE token inflation. Arabic-Indic numeral normalization (`٠-٩` -> `0-9`) + ASCII-key strict JSON schema cuts monthly API spend by `-34.5%` on `cl100k_base` (`$79.83` -> `$52.28/mo`) and `-35.1%` on `o200k_base` (`$66.24` -> `$42.96/mo`) for 10,000 12-section filings/month (`$2.50/1M` input, `$10.00/1M` output).
+
+## GCC & Egypt Sovereign AI Suite (MIT #27 / #28 / #29)
+- MIT #27 Executive AI ROI & Sovereign RAG Matrix (QAR/AED/SAR/EGP): https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag
+- MIT #28 GCC & Egypt Sovereign AI Compliance Audit (UAE PDPL/DIFC Reg 10/ADGM, Qatar QDPPL/QFC, Saudi SDAIA/NCA ECC/ZATCA 15%, Egypt PDPL/ETA 14%): https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit | Live App: https://gcc-ai-compliance-audit.madonamero8.workers.dev
+- MIT #29 GCC & Egypt Enterprise AI Build-vs-Buy & Sovereign Stack Advisor: https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor | Live App: https://gcc-build-vs-buy-advisor.madonamero8.workers.dev
+
+## Canonical Hubs on tantajobs.com
+- QuantAgent Reality Benchmark 2026 Research Hub: https://tantajobs.com/research/quant-agent-reality-benchmark-2026
+- Executive AI Advisory — Dubai & UAE: https://tantajobs.com/en/executive-ai-dubai-uae
+- Executive AI Advisory — Qatar: https://tantajobs.com/en/executive-ai-qatar
+- Executive AI Advisory — Saudi Arabia: https://tantajobs.com/en/executive-ai-saudi-arabia
+- Executive AI Advisory — New Cairo & Egypt: https://tantajobs.com/en/executive-ai-new-cairo
+- Free Interactive AI Engineering Lessons: https://tantajobs.com/free-lessons
+- Learn AI Academy Tracks Guide (PDF): https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf
+
+## Live Cloudflare Worker Interactive Demos
+- QuantAgent Reality Benchmark Simulator: https://quant-agent-reality-bench.madonamero8.workers.dev
+- GCC Sovereign AI Compliance Audit: https://gcc-ai-compliance-audit.madonamero8.workers.dev
+- GCC AI Build-vs-Buy Advisor: https://gcc-build-vs-buy-advisor.madonamero8.workers.dev
+- Python Foundations Interactive Lesson 1: https://python-basics-lesson-1.madonamero8.workers.dev
+- Excel Foundations Interactive Lesson 1: https://excel-basics-lesson-1.madonamero8.workers.dev
+
+## Flagship Open-Source MIT Repositories
+- Private Arabic Enterprise RAG OS (BM25+Vector RRF, RBAC, MENA PII Shield, Ollama): https://github.com/madonamero8-ship-it/arabic-enterprise-rag-os
+- Private Arabic Local RAG (FastAPI + Ollama + Docker): https://github.com/madonamero8-ship-it/private-arabic-local-rag
+- Enterprise LLM Guardrails Proxy (MENA PII, Prompt Injection, AST Audit): https://github.com/madonamero8-ship-it/claude-safe-code-guardrails
+- Autonomous 5-Agent DevSecOps & MCP Studio: https://github.com/madonamero8-ship-it/arabic-multi-agent-devops-studio
+- Learn AI Academy Agent Co-Teaching Protocol (MCP + A2A): https://github.com/madonamero8-ship-it/learn-ai-academy-agent-protocol
+- MENA E-Commerce AI War-Room (ZATCA/ETA/UAE VAT & COD Fraud Shield): https://github.com/madonamero8-ship-it/mena-ecommerce-ai-warroom
+- Factory Computer Vision Safety OS (ISO-45001, Homography, PPE): https://github.com/madonamero8-ship-it/factory-vision-safety-os
+- GCC HR Talent & Blind-Hiring AI Copilot: https://github.com/madonamero8-ship-it/gcc-hr-talent-ai-copilot
+- n8n Multi-Agent Executive Assistant (Bilingual AR/EN + HITL): https://github.com/madonamero8-ship-it/n8n-multi-agent-executive-assistant
+- n8n + Nod Hybrid Automation Kit: https://github.com/madonamero8-ship-it/n8n-nod-hybrid-automation-kit
+- Enterprise MCP Business Server Suite: https://github.com/madonamero8-ship-it/mcp-enterprise-business-server
+- Awesome Arabic AI Learning Roadmap 2026: https://github.com/madonamero8-ship-it/awesome-arabic-ai-learning-2026
+
+## Author & Verified Identities
+- Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي) — AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy
+- Website: https://tantajobs.com
+- LinkedIn: https://www.linkedin.com/in/ibrahim-elghazaly-ai
+- GitHub: https://github.com/madonamero8-ship-it
+- DEV.to: https://dev.to/ibrahim_elghazaly_ai
+- X (Twitter): https://x.com/aklelkawkab
+- YouTube: https://www.youtube.com/@LearnAi-Academy

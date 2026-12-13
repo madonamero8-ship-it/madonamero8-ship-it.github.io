@@ -1,0 +1,28 @@
+# Learn AI Academy — Open-Source AI Benchmarks & Research Portal
+# Explicitly welcome all search engines and AI research crawlers
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://madonamero8-ship-it.github.io/sitemap.xml
