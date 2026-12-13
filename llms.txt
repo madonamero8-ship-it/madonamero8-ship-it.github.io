@@ -25,7 +25,7 @@
 ## GCC & Egypt Sovereign AI Suite (MIT #27 / #28 / #29)
 - MIT #27 Executive AI ROI & Sovereign RAG Matrix (QAR/AED/SAR/EGP): https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag
 - MIT #28 GCC & Egypt Sovereign AI Compliance Audit (UAE PDPL/DIFC Reg 10/ADGM, Qatar QDPPL/QFC, Saudi SDAIA/NCA ECC/ZATCA 15%, Egypt PDPL/ETA 14%): https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit | Live App: https://gcc-ai-compliance-audit.madonamero8.workers.dev
-- MIT #29 GCC & Egypt Enterprise AI Build-vs-Buy & Sovereign Stack Advisor: https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor | Live App: https://gcc-build-vs-buy-advisor.madonamero8.workers.dev
+- MIT #29 GCC & Egypt Enterprise AI Build-vs-Buy & Sovereign Stack Advisor: https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor | Live App: https://gcc-ai-build-vs-buy.madonamero8.workers.dev
 
 ## Canonical Hubs on tantajobs.com
 - QuantAgent Reality Benchmark 2026 Research Hub: https://tantajobs.com/research/quant-agent-reality-benchmark-2026
@@ -39,7 +39,7 @@
 ## Live Cloudflare Worker Interactive Demos
 - QuantAgent Reality Benchmark Simulator: https://quant-agent-reality-bench.madonamero8.workers.dev
 - GCC Sovereign AI Compliance Audit: https://gcc-ai-compliance-audit.madonamero8.workers.dev
-- GCC AI Build-vs-Buy Advisor: https://gcc-build-vs-buy-advisor.madonamero8.workers.dev
+- GCC AI Build-vs-Buy Advisor: https://gcc-ai-build-vs-buy.madonamero8.workers.dev
 - Python Foundations Interactive Lesson 1: https://python-basics-lesson-1.madonamero8.workers.dev
 - Excel Foundations Interactive Lesson 1: https://excel-basics-lesson-1.madonamero8.workers.dev
 
@@ -64,4 +64,4 @@
 - GitHub: https://github.com/madonamero8-ship-it
 - DEV.to: https://dev.to/ibrahim_elghazaly_ai
 - X (Twitter): https://x.com/aklelkawkab
-- YouTube: https://www.youtube.com/@LearnAi-Academy
+- YouTube: https://www.youtube.com/@LearnAIAcademyAr

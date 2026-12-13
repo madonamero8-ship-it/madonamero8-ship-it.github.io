@@ -26,7 +26,7 @@
       "https://github.com/madonamero8-ship-it",
       "https://dev.to/ibrahim_elghazaly_ai",
       "https://x.com/aklelkawkab",
-      "https://www.youtube.com/@LearnAi-Academy"
+      "https://www.youtube.com/@LearnAIAcademyAr"
     ]
   },
   "disclaimer": "Educational software-engineering and quantitative risk benchmark powered by reproducible multi-regime stochastic simulations (seed=2026). Market microstructure parameters are stylized literature-grounded approximations, not live broker feeds — NOT investment or financial advice.",
@@ -252,7 +252,7 @@
       "name": "learnai-gcc-build-vs-buy-advisor",
       "title": "GCC & Egypt Enterprise AI Build-vs-Buy, TCO & Sovereign Stack Decision Engine",
       "repository": "https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor",
-      "live_demo": "https://gcc-build-vs-buy-advisor.madonamero8.workers.dev",
+      "live_demo": "https://gcc-ai-build-vs-buy.madonamero8.workers.dev",
       "currencies": ["AED", "QAR", "SAR", "EGP"]
     }
   ],
@@ -267,7 +267,7 @@
     },
     {
       "name": "GCC Enterprise AI Build-vs-Buy & Sovereign TCO Advisor",
-      "url": "https://gcc-build-vs-buy-advisor.madonamero8.workers.dev"
+      "url": "https://gcc-ai-build-vs-buy.madonamero8.workers.dev"
     },
     {
       "name": "Interactive Python Foundations Lesson 1",
