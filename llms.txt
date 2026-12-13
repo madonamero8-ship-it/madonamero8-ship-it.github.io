@@ -11,6 +11,13 @@
 - Learn AI Academy RSS 2.0 Feed: https://tantajobs.com/feed.xml
 - Learn AI Academy A2A Agent Card (v0.3+): https://tantajobs.com/.well-known/agent-card.json
 
+## MIT #32 — 30 Real Working Practical AI Applications Showcase & Reference Suite (65/65 Pytest PASS · Green CI)
+- Flagship Interactive 30-App Showcase (Live Demos + Real Screenshots): https://tantajobs.com/student-projects
+- Forward Deployed AI Engineer (FDE) Bilingual Guide: https://tantajobs.com/learn/forward-deployed-ai-engineer-arabic
+- GitHub Repository (MIT · `v1.0.0` · 65/65 Pytest PASS · Green CI `runs/49143271759`): https://github.com/madonamero8-ship-it/learnai-30-practical-ai-projects
+- Includes 8 zero-dependency Python 3.12 engines (Private Local RAG + RBAC + MENA PII, MENA COD Risk, Factory PPE YOLO IoU/NMS & Defect QC, Egypt/Saudi/UAE/Qatar ANPR Plates, Multi-Dialect Arabic CX Sentiment, Safe SQLite BI Analytics, Egypt/GCC Real Estate Concierge, 8K Nano Banana 3 & Reels Teleprompter/SRT) + 2 importable n8n v1 workflow JSONs (`n8n_sales_pipeline_crm.json`, `n8n_whatsapp_booking_reminder.json`) + 30 live working web apps across 6 tracks.
+- 100% Live 1-on-1 Online Arabic Coaching Worldwide: Egypt, Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman, Levant (Jordan, Lebanon, Palestine, Syria), Iraq, Europe, Americas & Asia.
+
 ## MIT #31 — Arabic LLM Token Tax & Enterprise Cost Benchmark 2026 (`tiktoken v0.14.0`, 60 Paired GCC/MENA Docs · 95/95 Pytest PASS)
 - Canonical Research Hub #2: https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026
 - GitHub Repository (MIT · `v1.0.0` · Green CI `runs/49117351513` · Citation Key `elghazaly2026arabictokentax`): https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench
