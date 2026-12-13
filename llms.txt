@@ -8,6 +8,24 @@
 - Portal Home: https://madonamero8-ship-it.github.io/
 - Canonical JSON Dataset: https://madonamero8-ship-it.github.io/benchmarks.json
 - XML Sitemap: https://madonamero8-ship-it.github.io/sitemap.xml
+- Learn AI Academy RSS 2.0 Feed: https://tantajobs.com/feed.xml
+- Learn AI Academy A2A Agent Card (v0.3+): https://tantajobs.com/.well-known/agent-card.json
+
+## MIT #31 — Arabic LLM Token Tax & Enterprise Cost Benchmark 2026 (`tiktoken v0.14.0`, 60 Paired GCC/MENA Docs · 95/95 Pytest PASS)
+- Canonical Research Hub #2: https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026
+- GitHub Repository (MIT · `v1.0.0` · Green CI `runs/49117351513` · Citation Key `elghazaly2026arabictokentax`): https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench
+- Live Interactive Cloudflare Worker Optimizer & FinOps Calculator: https://arabic-token-tax-bench.madonamero8.workers.dev
+- Public Benchmark JSON API: https://arabic-token-tax-bench.madonamero8.workers.dev/api/benchmark.json
+- OpenAPI 3.1.0 Spec: https://arabic-token-tax-bench.madonamero8.workers.dev/openapi.json
+- GitHub Pages Interactive Dashboard: https://madonamero8-ship-it.github.io/learnai-arabic-llm-token-tax-bench/
+
+### Headline Verified Findings (`tiktoken v0.14.0`, 60 Paired Docs Across 6 Verticals + 10 ERP/ReAct JSON Payloads)
+- **Overall 60-Doc Corpus (`cl100k_base`):** EN `5,079` vs AR raw `17,248` (**`3.40x`** / `3.3959x`, max `4.84x`); Safe opt `14,948` (`-13.33%`), Aggressive `14,917` (`-13.51%`). 128K Context Shrinkage: `445` AR raw docs vs `1,512` EN (`-70.6%`).
+- **Overall 60-Doc Corpus (`o200k_base`):** EN `5,006` vs AR raw `8,297` (**`1.66x`** / `1.6574x`, max `2.34x`); Safe opt `7,219` (`-12.99%`), Aggressive `7,209` (`-13.11%`). 128K Context Shrinkage: `925` AR raw docs vs `1,534` EN (`-39.7%`).
+- **Novel Discovery #1 — The `8.46x` Python `json.dumps()` Trap:** Default `ensure_ascii=True, indent=2` inflates Arabic ReAct/ERP JSON payloads to `8,891` (`8.41x` `cl100k`) / `8,889` (`8.46x` `o200k`) vs EN `1,057`/`1,051`. Compact ASCII-key UTF-8 JSON (`dumps_compact_json`) drops to `1,640` / `1,248` — cutting **`-54.99%` (`cl100k`) / `-45.74%` (`o200k`)** vs pretty UTF-8 Arabic JSON (`3,644`/`2,300`), and **`-81.55%` / `-85.96%`** vs Python default escaped JSON.
+- **Novel Discovery #2 — The `o200k_base` Alef-Hamza Trap:** Classic Arabic `normalize_alef=True` (`أ/إ/آ -> ا`) actively **wastes `+70` extra tokens** on `o200k_base` (`7,279` vs `7,209`) because GPT-4o/o1/o3 learned native BPE merges for hamza-spelled words (`إلى`, `أن`, `أو`).
+- **6 Verticals (`cl100k` / `o200k` / Safe Cut):** Commercial Contracts (MSA/SLA/NDA) `4.10x` / `1.97x` (`-21.61%` / `-24.93%`); Regulatory Compliance (SDAIA/DIFC/QDPPL) `3.75x` / `1.76x` (`-8.08%` / `-11.91%`); Financial Disclosures (Tadawul/DFM/EGX30) `3.38x` / `1.55x` (`-14.20%` / `-8.70%`); ERP & RAG Chunks (SAP/ZATCA/HR) `3.38x` / `1.64x` (`-10.77%` / `-10.88%`); Customer Support & WhatsApp (Gulf & Egyptian) `3.23x` / `1.61x` (`-11.24%` / `-10.38%`); Healthcare Claims (NPHIES/DHA/ICD-10) `2.82x` / `1.52x` (`-12.50%` / `-10.62%`).
+- **100K Multi-Turn Workflows/Mo Savings (Combined Text + Compact JSON):** GPT-4-Turbo (`cl100k`) `$2,161.35/mo` (`SAR 8,105` / `AED 7,938` / `QAR 7,867` / `EGP 106,987`, `-18.76%`; or `$4,260.15/mo` / `-31.28%` vs Python escaped JSON); Claude-Tier Proxy (`cl100k`) `$764.95/mo` (`SAR 2,869` / `AED 2,809` / `QAR 2,784` / `EGP 37,865`, `-17.71%`; or `$1,394.60/mo` / `-28.19%` vs escaped JSON); GPT-4o / GPT-4.1 (`o200k`) `$286.50/mo` (`SAR 1,074` / `AED 1,052` / `QAR 1,043` / `EGP 14,182`, `-17.76%`; or `$945.40/mo` / `-41.62%` vs escaped JSON).
 
 ## MIT #30 — QuantAgent Reality Benchmark 2026 (25,000 Seeded Runs)
 - Canonical Research Hub: https://tantajobs.com/research/quant-agent-reality-benchmark-2026
@@ -28,22 +46,26 @@
 - MIT #29 GCC & Egypt Enterprise AI Build-vs-Buy & Sovereign Stack Advisor: https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor | Live App: https://gcc-ai-build-vs-buy.madonamero8.workers.dev
 
 ## Canonical Hubs on tantajobs.com
-- QuantAgent Reality Benchmark 2026 Research Hub: https://tantajobs.com/research/quant-agent-reality-benchmark-2026
+- Arabic LLM Token Tax Benchmark 2026 Research Hub #2 (MIT #31): https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026
+- QuantAgent Reality Benchmark 2026 Research Hub #1 (MIT #30): https://tantajobs.com/research/quant-agent-reality-benchmark-2026
 - Executive AI Advisory — Dubai & UAE: https://tantajobs.com/en/executive-ai-dubai-uae
-- Executive AI Advisory — Qatar: https://tantajobs.com/en/executive-ai-qatar
-- Executive AI Advisory — Saudi Arabia: https://tantajobs.com/en/executive-ai-saudi-arabia
-- Executive AI Advisory — New Cairo & Egypt: https://tantajobs.com/en/executive-ai-new-cairo
+- Executive AI Advisory — Doha & Qatar: https://tantajobs.com/en/executive-ai-doha-qatar
+- Executive AI Advisory — Riyadh & Saudi Arabia: https://tantajobs.com/en/executive-ai-riyadh-saudi
+- Executive AI Advisory — New Cairo & Egypt: https://tantajobs.com/en/executive-ai-new-cairo-egypt
 - Free Interactive AI Engineering Lessons: https://tantajobs.com/free-lessons
 - Learn AI Academy Tracks Guide (PDF): https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf
 
 ## Live Cloudflare Worker Interactive Demos
-- QuantAgent Reality Benchmark Simulator: https://quant-agent-reality-bench.madonamero8.workers.dev
+- Arabic LLM Token Tax Optimizer & FinOps Calculator (MIT #31): https://arabic-token-tax-bench.madonamero8.workers.dev
+- QuantAgent Reality Benchmark Simulator (MIT #30): https://quant-agent-reality-bench.madonamero8.workers.dev
 - GCC Sovereign AI Compliance Audit: https://gcc-ai-compliance-audit.madonamero8.workers.dev
 - GCC AI Build-vs-Buy Advisor: https://gcc-ai-build-vs-buy.madonamero8.workers.dev
 - Python Foundations Interactive Lesson 1: https://python-basics-lesson-1.madonamero8.workers.dev
 - Excel Foundations Interactive Lesson 1: https://excel-basics-lesson-1.madonamero8.workers.dev
 
-## Flagship Open-Source MIT Repositories
+## Flagship Open-Source MIT Repositories (31 MIT Repos · 239/239 Pytest PASS)
+- Arabic LLM Token Tax & Enterprise Cost Benchmark 2026 (MIT #31 · tiktoken v0.14.0 · 95/95 Pytest PASS): https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench
+- QuantAgent Reality Benchmark 2026 (MIT #30 · 25,000 runs · 50/50 Pytest PASS): https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench
 - Private Arabic Enterprise RAG OS (BM25+Vector RRF, RBAC, MENA PII Shield, Ollama): https://github.com/madonamero8-ship-it/arabic-enterprise-rag-os
 - Private Arabic Local RAG (FastAPI + Ollama + Docker): https://github.com/madonamero8-ship-it/private-arabic-local-rag
 - Enterprise LLM Guardrails Proxy (MENA PII, Prompt Injection, AST Audit): https://github.com/madonamero8-ship-it/claude-safe-code-guardrails

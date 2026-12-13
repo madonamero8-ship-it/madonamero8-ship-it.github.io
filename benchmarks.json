@@ -1,19 +1,27 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "portal_url": "https://madonamero8-ship-it.github.io/",
   "published_date": "2026-12-13",
   "license": "MIT",
   "organization": {
     "name": "Learn AI Academy",
     "url": "https://tantajobs.com",
-    "research_hub": "https://tantajobs.com/research/quant-agent-reality-benchmark-2026",
+    "research_hub": "https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026",
+    "research_hubs": [
+      "https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026",
+      "https://tantajobs.com/research/quant-agent-reality-benchmark-2026"
+    ],
+    "rss_feed": "https://tantajobs.com/feed.xml",
+    "agent_card_v03": "https://tantajobs.com/.well-known/agent-card.json",
     "free_lessons_url": "https://tantajobs.com/free-lessons",
     "tracks_guide_pdf": "https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf",
+    "open_source_repos_count": 31,
+    "pytest_checks_passing": "239/239 Pytest PASS",
     "regional_hubs": {
       "uae_dubai": "https://tantajobs.com/en/executive-ai-dubai-uae",
-      "qatar": "https://tantajobs.com/en/executive-ai-qatar",
-      "saudi_arabia": "https://tantajobs.com/en/executive-ai-saudi-arabia",
-      "egypt_new_cairo": "https://tantajobs.com/en/executive-ai-new-cairo"
+      "qatar_doha": "https://tantajobs.com/en/executive-ai-doha-qatar",
+      "saudi_riyadh": "https://tantajobs.com/en/executive-ai-riyadh-saudi",
+      "egypt_new_cairo": "https://tantajobs.com/en/executive-ai-new-cairo-egypt"
     }
   },
   "author": {
@@ -30,6 +38,94 @@
     ]
   },
   "disclaimer": "Educational software-engineering and quantitative risk benchmark powered by reproducible multi-regime stochastic simulations (seed=2026). Market microstructure parameters are stylized literature-grounded approximations, not live broker feeds — NOT investment or financial advice.",
+  "mit_31_arabic_llm_token_tax_benchmark_2026": {
+    "id": "MIT-31",
+    "title": "Arabic LLM Token Tax & Enterprise Cost Benchmark 2026",
+    "subtitle": "Official tiktoken v0.14.0 cl100k_base & o200k_base Measurements Across 60 Paired GCC/MENA Enterprise Documents (6 Verticals), 10 Structured ERP/ReAct JSON Payloads, and a Zero-Dependency Production Optimizer",
+    "version": "1.0.0",
+    "citation_key": "elghazaly2026arabictokentax",
+    "repository": "https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench",
+    "ci_run_url": "https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench/actions/runs/49117351513",
+    "canonical_research_page": "https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026",
+    "live_worker": "https://arabic-token-tax-bench.madonamero8.workers.dev",
+    "live_api": "https://arabic-token-tax-bench.madonamero8.workers.dev/api/benchmark.json",
+    "openapi_spec": "https://arabic-token-tax-bench.madonamero8.workers.dev/openapi.json",
+    "github_pages_dashboard": "https://madonamero8-ship-it.github.io/learnai-arabic-llm-token-tax-bench/",
+    "reproducibility": {
+      "tokenizer_engine": "tiktoken v0.14.0",
+      "paired_documents": 60,
+      "verticals": 6,
+      "structured_json_payloads": 10,
+      "pytest_verified": "95/95 Pytest PASS"
+    },
+    "overall_corpus": {
+      "cl100k_base": {
+        "english_tokens": 5079,
+        "arabic_raw_tokens": 17248,
+        "tax_multiplier": 3.40,
+        "exact_tax_multiplier": 3.3959,
+        "max_doc_multiplier": 4.84,
+        "safe_optimized_tokens": 14948,
+        "safe_cut_pct": -13.33,
+        "aggressive_optimized_tokens": 14917,
+        "aggressive_cut_pct": -13.51,
+        "context_128k_docs_en": 1512,
+        "context_128k_docs_ar_raw": 445,
+        "context_128k_shrinkage_pct": -70.6
+      },
+      "o200k_base": {
+        "english_tokens": 5006,
+        "arabic_raw_tokens": 8297,
+        "tax_multiplier": 1.66,
+        "exact_tax_multiplier": 1.6574,
+        "max_doc_multiplier": 2.34,
+        "safe_optimized_tokens": 7219,
+        "safe_cut_pct": -12.99,
+        "aggressive_optimized_tokens": 7209,
+        "aggressive_cut_pct": -13.11,
+        "context_128k_docs_en": 1534,
+        "context_128k_docs_ar_raw": 925,
+        "context_128k_shrinkage_pct": -39.7
+      }
+    },
+    "novel_discoveries": {
+      "python_json_dumps_escape_trap": {
+        "en_compact_cl100k": 1057,
+        "en_compact_o200k": 1051,
+        "ar_pretty_utf8_cl100k": 3644,
+        "ar_pretty_utf8_o200k": 2300,
+        "ar_default_escaped_cl100k": 8891,
+        "ar_default_escaped_multiplier_cl100k": 8.41,
+        "ar_default_escaped_o200k": 8889,
+        "ar_default_escaped_multiplier_o200k": 8.46,
+        "compact_ascii_key_utf8_cl100k": 1640,
+        "compact_ascii_key_utf8_o200k": 1248,
+        "cut_vs_pretty_utf8_cl100k_pct": -54.99,
+        "cut_vs_pretty_utf8_o200k_pct": -45.74,
+        "cut_vs_escaped_cl100k_pct": -81.55,
+        "cut_vs_escaped_o200k_pct": -85.96
+      },
+      "o200k_alef_hamza_trap": {
+        "o200k_normalize_alef_true_tokens": 7279,
+        "o200k_normalize_alef_false_tokens": 7209,
+        "wasted_extra_tokens": 70,
+        "finding": "Classic normalize_alef=True (أ/إ/آ -> ا) hurts o200k_base by +70 tokens because GPT-4o/o1/o3 learned native BPE merges for hamza-spelled words (إلى, أن, أو)."
+      }
+    },
+    "vertical_breakdown": [
+      { "vertical": "Commercial Contracts (MSA/SLA/NDA)", "cl100k_tax_x": 4.10, "o200k_tax_x": 1.97, "safe_cut_cl100k_pct": -21.61, "safe_cut_o200k_pct": -24.93 },
+      { "vertical": "Regulatory Compliance (SDAIA/DIFC/QDPPL)", "cl100k_tax_x": 3.75, "o200k_tax_x": 1.76, "safe_cut_cl100k_pct": -8.08, "safe_cut_o200k_pct": -11.91 },
+      { "vertical": "Financial Disclosures (Tadawul/DFM/EGX30)", "cl100k_tax_x": 3.38, "o200k_tax_x": 1.55, "safe_cut_cl100k_pct": -14.20, "safe_cut_o200k_pct": -8.70 },
+      { "vertical": "ERP & RAG Chunks (SAP/ZATCA/HR)", "cl100k_tax_x": 3.38, "o200k_tax_x": 1.64, "safe_cut_cl100k_pct": -10.77, "safe_cut_o200k_pct": -10.88 },
+      { "vertical": "Customer Support & WhatsApp (Gulf & Egyptian)", "cl100k_tax_x": 3.23, "o200k_tax_x": 1.61, "safe_cut_cl100k_pct": -11.24, "safe_cut_o200k_pct": -10.38 },
+      { "vertical": "Healthcare Claims (NPHIES/DHA/ICD-10)", "cl100k_tax_x": 2.82, "o200k_tax_x": 1.52, "safe_cut_cl100k_pct": -12.50, "safe_cut_o200k_pct": -10.62 }
+    ],
+    "monthly_savings_100k_workflows": {
+      "gpt4_turbo_cl100k": { "usd": 2161.35, "sar": 8105, "aed": 7938, "qar": 7867, "egp": 106987, "cut_pct": -18.76, "vs_escaped_json_usd": 4260.15, "vs_escaped_json_cut_pct": -31.28 },
+      "claude_tier_proxy_cl100k": { "usd": 764.95, "sar": 2869, "aed": 2809, "qar": 2784, "egp": 37865, "cut_pct": -17.71, "vs_escaped_json_usd": 1394.60, "vs_escaped_json_cut_pct": -28.19 },
+      "gpt4o_gpt41_o200k": { "usd": 286.50, "sar": 1074, "aed": 1052, "qar": 1043, "egp": 14182, "cut_pct": -17.76, "vs_escaped_json_usd": 945.40, "vs_escaped_json_cut_pct": -41.62 }
+    }
+  },
   "mit_30_quant_agent_reality_benchmark_2026": {
     "id": "MIT-30",
     "title": "QuantAgent Reality Benchmark 2026",
@@ -258,7 +354,11 @@
   ],
   "live_cloudflare_worker_demos": [
     {
-      "name": "QuantAgent Reality Benchmark 2026 Interactive Simulator",
+      "name": "Arabic LLM Token Tax Optimizer & FinOps Calculator (MIT #31)",
+      "url": "https://arabic-token-tax-bench.madonamero8.workers.dev"
+    },
+    {
+      "name": "QuantAgent Reality Benchmark 2026 Interactive Simulator (MIT #30)",
       "url": "https://quant-agent-reality-bench.madonamero8.workers.dev"
     },
     {
@@ -279,6 +379,7 @@
     }
   ],
   "flagship_open_source_repositories": [
+    "https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench",
     "https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench",
     "https://github.com/madonamero8-ship-it/learnai-gcc-build-vs-buy-advisor",
     "https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit",

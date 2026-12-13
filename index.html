@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Learn AI Academy — Open-Source AI Benchmarks &amp; Research Portal (Eng. Ibrahim Elghazaly)</title>
-  <meta name="description" content="Open-source AI engineering benchmarks, MIT #30 QuantAgent Reality Benchmark 2026 (25,000 seeded runs), Arabic financial disclosure BPE token tax findings, and GCC &amp; Egypt Sovereign AI Compliance Suite (MIT #27/#28/#29) by Eng. Ibrahim Elghazaly — Learn AI Academy.">
+  <meta name="description" content="Open-source AI engineering benchmarks by Eng. Ibrahim Elghazaly (Learn AI Academy · 31 MIT Repos · 239/239 Pytest PASS): MIT #31 Arabic LLM Token Tax &amp; Enterprise Cost Benchmark 2026 (tiktoken v0.14.0, 3.40x cl100k / 1.66x o200k, 8.46x Python json.dumps trap, o200k Alef-Hamza trap), MIT #30 QuantAgent Reality Benchmark 2026 (25,000 runs), and GCC &amp; Egypt Sovereign AI Suite (MIT #27–#29).">
   <meta name="author" content="Eng. Ibrahim Elghazaly">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://madonamero8-ship-it.github.io/">
@@ -13,7 +13,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Learn AI Academy — Open-Source AI Benchmarks &amp; Research Portal (Eng. Ibrahim Elghazaly)">
-  <meta property="og:description" content="Reproducible 25,000-run QuantAgent Reality Benchmark 2026, Arabic BPE financial token tax analysis, and GCC &amp; Egypt Sovereign AI Suite (MIT #27–#30).">
+  <meta property="og:description" content="MIT #31 Arabic LLM Token Tax Benchmark 2026 (tiktoken v0.14.0 · 60 GCC/MENA docs · 8.46x Python JSON trap), MIT #30 QuantAgent Reality Benchmark 2026 (25,000 runs), and GCC &amp; Egypt Sovereign AI Suite (MIT #27–#31).">
   <meta property="og:url" content="https://madonamero8-ship-it.github.io/">
   <meta property="og:site_name" content="Learn AI Academy Research Portal">
   <meta name="twitter:card" content="summary_large_image">
@@ -57,6 +57,59 @@
           "https://dev.to/ibrahim_elghazaly_ai",
           "https://x.com/aklelkawkab",
           "https://www.youtube.com/@LearnAIAcademyAr"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://madonamero8-ship-it.github.io/#mit31-article",
+        "headline": "Arabic LLM Token Tax & Enterprise Cost Benchmark 2026: Empirical cl100k_base & o200k_base Measurements Across 60 Bilingual Enterprise Documents and a Zero-Dependency Production Optimizer",
+        "author": {
+          "@id": "https://madonamero8-ship-it.github.io/#person"
+        },
+        "publisher": {
+          "@id": "https://tantajobs.com/#organization"
+        },
+        "datePublished": "2026-12-13",
+        "inLanguage": ["en", "ar"],
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026",
+        "sameAs": [
+          "https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench",
+          "https://arabic-token-tax-bench.madonamero8.workers.dev",
+          "https://madonamero8-ship-it.github.io/learnai-arabic-llm-token-tax-bench/"
+        ],
+        "abstract": "Measured with official OpenAI tiktoken v0.14.0 across 60 paired EN/AR GCC/MENA enterprise documents spanning 6 verticals + 10 ERP/ReAct JSON payloads (95/95 Pytest PASS): Arabic consumes 3.40x cl100k_base tokens (17,248 vs 5,079, max 4.84x, -70.6% 128K context) and 1.66x o200k_base tokens (8,297 vs 5,006, max 2.34x, -39.7% 128K context); Python default json.dumps(ensure_ascii=True, indent=2) inflates Arabic payloads to 8.41x/8.46x (8,891/8,889 tokens), cut by -81.55%/-85.96% via compact ASCII-key UTF-8 JSON; classic normalize_alef=True wastes +70 tokens on o200k_base (7,279 vs 7,209). Zero-dependency Python optimizer saves up to $2,161.35/mo ($4,260.15/mo vs escaped JSON) on GPT-4-Turbo and $286.50/mo ($945.40/mo vs escaped JSON) on GPT-4o at 100K workflows/mo."
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://madonamero8-ship-it.github.io/#mit31-dataset",
+        "name": "MIT #31 Arabic LLM Token Tax & Enterprise Cost Benchmark 2026 Dataset (tiktoken v0.14.0)",
+        "description": "Empirical tokenization telemetry across 60 paired EN/AR GCC/MENA enterprise docs (6 verticals), 10 ReAct/ERP JSON serialization payloads, Alef-Hamza ablation, and multi-currency USD/SAR/AED/QAR/EGP enterprise FinOps savings (95/95 Pytest PASS).",
+        "creator": {
+          "@id": "https://madonamero8-ship-it.github.io/#person"
+        },
+        "publisher": {
+          "@id": "https://tantajobs.com/#organization"
+        },
+        "license": "https://opensource.org/licenses/MIT",
+        "version": "1.0.0",
+        "url": "https://arabic-token-tax-bench.madonamero8.workers.dev/api/benchmark.json",
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://arabic-token-tax-bench.madonamero8.workers.dev/api/benchmark.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/vnd.oai.openapi+json;version=3.1.0",
+            "contentUrl": "https://arabic-token-tax-bench.madonamero8.workers.dev/openapi.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://madonamero8-ship-it.github.io/benchmarks.json"
+          }
         ]
       },
       {
@@ -382,17 +435,18 @@
       <div class="meta-bar">
         <a href="https://madonamero8-ship-it.github.io/benchmarks.json">benchmarks.json</a>
         <a href="https://madonamero8-ship-it.github.io/llms.txt">llms.txt</a>
-        <a href="https://madonamero8-ship-it.github.io/sitemap.xml">sitemap.xml</a>
-        <a href="https://github.com/madonamero8-ship-it">GitHub (@madonamero8-ship-it)</a>
-        <a href="https://tantajobs.com/research/quant-agent-reality-benchmark-2026">Canonical Paper Hub</a>
+        <a href="https://tantajobs.com/feed.xml">feed.xml (RSS)</a>
+        <a href="https://github.com/madonamero8-ship-it">GitHub (31 MIT Repos · 239/239 Pytest)</a>
+        <a href="https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026">MIT #31 Paper Hub</a>
+        <a href="https://tantajobs.com/research/quant-agent-reality-benchmark-2026">MIT #30 Paper Hub</a>
       </div>
     </div>
   </header>
 
   <nav class="toc" aria-label="Portal Navigation">
     <div class="container">
+      <a href="#mit-31-arabic-token-tax">MIT #31 Arabic Token Tax</a>
       <a href="#mit-30-benchmark">MIT #30 QuantAgent Benchmark</a>
-      <a href="#arabic-token-tax">Arabic Token &amp; Retry Tax</a>
       <a href="#gcc-sovereign-suite">GCC Sovereign Suite (MIT #27–#29)</a>
       <a href="#live-demos">Live Worker Demos</a>
       <a href="#canonical-hubs">Canonical Hubs</a>
@@ -402,6 +456,138 @@
   </nav>
 
   <main class="container">
+    <section id="mit-31-arabic-token-tax">
+      <h2>MIT #31 — Arabic LLM Token Tax &amp; Enterprise Cost Benchmark 2026 (<code>tiktoken v0.14.0</code> · 95/95 Pytest PASS)</h2>
+      <p>
+        Empirically measured using official OpenAI <code>tiktoken v0.14.0</code> (<code>cl100k_base</code> &amp; <code>o200k_base</code>) across <strong>60 semantically paired EN/AR GCC &amp; MENA enterprise documents</strong> spanning <strong>6 regulated verticals</strong> plus <strong>10 structured ERP/ReAct tool JSON payloads</strong> — accompanied by a zero-dependency Python production optimizer (<code>v1.0.0</code>, Green CI <code>runs/49117351513</code>, citation key <code>elghazaly2026arabictokentax</code>).
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi accent">
+          <div class="val">3.40&times; / 1.66&times;</div>
+          <div class="lbl">60-doc Arabic token tax: <code>cl100k</code> 17,248 vs 5,079 (max 4.84&times;, -70.6% 128K window) · <code>o200k</code> 8,297 vs 5,006 (max 2.34&times;, -39.7% window)</div>
+        </div>
+        <div class="kpi danger">
+          <div class="val">8.46&times; Trap</div>
+          <div class="lbl">Python default <code>json.dumps(ensure_ascii=True, indent=2)</code> hits 8,891 (8.41&times;) / 8,889 (8.46&times;) tokens; compact UTF-8 JSON cuts <strong>-81.55% / -85.96%</strong></div>
+        </div>
+        <div class="kpi danger">
+          <div class="val">+70 Tokens</div>
+          <div class="lbl"><strong><code>o200k_base</code> Alef-Hamza Trap:</strong> Classic <code>normalize_alef=True</code> (<code>أ/إ/آ &rarr; ا</code>) wastes +70 tokens (7,279 vs 7,209) by breaking GPT-4o BPE merges</div>
+        </div>
+        <div class="kpi ok">
+          <div class="val">$2,161–$4,260/mo</div>
+          <div class="lbl">100K workflows/mo savings on GPT-4-Turbo (-18.76% vs UTF-8 / -31.28% vs escaped JSON); GPT-4o saves $286.50/mo (-17.76%) or $945.40/mo (-41.62%)</div>
+        </div>
+      </div>
+
+      <h3>6 GCC &amp; MENA Enterprise Verticals (<code>tiktoken v0.14.0</code> · 10 Paired Docs Each)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Enterprise Vertical</th>
+              <th class="num">cl100k Tax</th>
+              <th class="num">o200k Tax</th>
+              <th class="num">Safe Cut (cl100k)</th>
+              <th class="num">Safe Cut (o200k)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight">
+              <td>Commercial Contracts (MSA / SLA / NDA)</td>
+              <td class="num">4.10&times;</td>
+              <td class="num">1.97&times;</td>
+              <td class="num">-21.61%</td>
+              <td class="num">-24.93%</td>
+            </tr>
+            <tr>
+              <td>Regulatory Compliance (SDAIA / DIFC / QDPPL)</td>
+              <td class="num">3.75&times;</td>
+              <td class="num">1.76&times;</td>
+              <td class="num">-8.08%</td>
+              <td class="num">-11.91%</td>
+            </tr>
+            <tr>
+              <td>Financial Disclosures (Tadawul / DFM / EGX30)</td>
+              <td class="num">3.38&times;</td>
+              <td class="num">1.55&times;</td>
+              <td class="num">-14.20%</td>
+              <td class="num">-8.70%</td>
+            </tr>
+            <tr>
+              <td>ERP &amp; RAG Chunks (SAP / ZATCA / HR)</td>
+              <td class="num">3.38&times;</td>
+              <td class="num">1.64&times;</td>
+              <td class="num">-10.77%</td>
+              <td class="num">-10.88%</td>
+            </tr>
+            <tr>
+              <td>Customer Support &amp; WhatsApp (Gulf &amp; Egyptian)</td>
+              <td class="num">3.23&times;</td>
+              <td class="num">1.61&times;</td>
+              <td class="num">-11.24%</td>
+              <td class="num">-10.38%</td>
+            </tr>
+            <tr>
+              <td>Healthcare Claims (NPHIES / DHA / ICD-10)</td>
+              <td class="num">2.82&times;</td>
+              <td class="num">1.52&times;</td>
+              <td class="num">-12.50%</td>
+              <td class="num">-10.62%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>100K Multi-Turn Workflows/Mo Enterprise Savings (Combined Text + Compact JSON)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>API Tier</th>
+              <th class="num">Savings vs UTF-8 (USD)</th>
+              <th>GCC &amp; Egypt Currencies</th>
+              <th class="num">Cost Cut</th>
+              <th class="num">vs Python Escaped JSON</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight">
+              <td>GPT-4-Turbo (<code>cl100k</code>)</td>
+              <td class="num">$2,161.35/mo</td>
+              <td>SAR 8,105 · AED 7,938 · QAR 7,867 · EGP 106,987</td>
+              <td class="num">-18.76%</td>
+              <td class="num">$4,260.15/mo (-31.28%)</td>
+            </tr>
+            <tr>
+              <td>Claude-Tier Proxy (<code>cl100k</code>)</td>
+              <td class="num">$764.95/mo</td>
+              <td>SAR 2,869 · AED 2,809 · QAR 2,784 · EGP 37,865</td>
+              <td class="num">-17.71%</td>
+              <td class="num">$1,394.60/mo (-28.19%)</td>
+            </tr>
+            <tr class="highlight">
+              <td>GPT-4o / GPT-4.1 (<code>o200k</code>)</td>
+              <td class="num">$286.50/mo</td>
+              <td>SAR 1,074 · AED 1,052 · QAR 1,043 · EGP 14,182</td>
+              <td class="num">-17.76%</td>
+              <td class="num">$945.40/mo (-41.62%)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="link-row">
+        <a href="https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026">Full Research Paper (tantajobs.com) &rarr;</a>
+        <a href="https://arabic-token-tax-bench.madonamero8.workers.dev">Live Optimizer &amp; FinOps Worker &rarr;</a>
+        <a href="https://arabic-token-tax-bench.madonamero8.workers.dev/api/benchmark.json">JSON API &rarr;</a>
+        <a href="https://arabic-token-tax-bench.madonamero8.workers.dev/openapi.json">OpenAPI 3.1.0 &rarr;</a>
+        <a href="https://madonamero8-ship-it.github.io/learnai-arabic-llm-token-tax-bench/">GitHub Pages Dashboard &rarr;</a>
+        <a href="https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench">MIT Repo #31 &rarr;</a>
+      </div>
+    </section>
+
     <div class="disclaimer" role="note">
       <strong>Scientific &amp; Educational Simulation Disclaimer:</strong> All quantitative trading and prediction-market benchmarks published on this portal are <strong>educational software-engineering and risk-architecture benchmarks</strong> executed via reproducible, deterministic multi-regime stochastic simulations (<code>seed=2026</code>). Market microstructure friction parameters are stylized literature-grounded approximations, not live broker feeds — <strong>NOT investment or financial advice</strong>.
     </div>
@@ -647,7 +833,12 @@
       <h2>Live Interactive Cloudflare Worker Demos</h2>
       <div class="card-grid">
         <article class="card">
-          <span class="tag">Benchmark App</span>
+          <span class="tag">MIT #31 Benchmark</span>
+          <h3><a href="https://arabic-token-tax-bench.madonamero8.workers.dev">Arabic LLM Token Tax Optimizer &amp; FinOps Calculator</a></h3>
+          <p>Live interactive Arabic text &amp; JSON token optimizer, 6-vertical tiktoken v0.14.0 dashboard, OpenAPI 3.1.0 spec &amp; multi-currency USD/SAR/AED/QAR/EGP savings calculator.</p>
+        </article>
+        <article class="card">
+          <span class="tag">MIT #30 Benchmark</span>
           <h3><a href="https://quant-agent-reality-bench.madonamero8.workers.dev">QuantAgent Reality Benchmark Simulator</a></h3>
           <p>Interactive EN/AR stress-test simulator exploring fees, slippage, look-ahead bias, and deterministic risk guardrails across 5 markets.</p>
         </article>
@@ -677,18 +868,20 @@
     <section id="canonical-hubs">
       <h2>Canonical Research, Executive Advisory &amp; Learning Hubs (tantajobs.com)</h2>
       <ul class="clean">
-        <li><strong>Research Whitepaper Hub:</strong> <a href="https://tantajobs.com/research/quant-agent-reality-benchmark-2026">QuantAgent Reality Benchmark 2026 — tantajobs.com</a></li>
+        <li><strong>Research Whitepaper Hub #2 (MIT #31):</strong> <a href="https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026">Arabic LLM Token Tax &amp; Enterprise Cost Benchmark 2026 — tantajobs.com</a></li>
+        <li><strong>Research Whitepaper Hub #1 (MIT #30):</strong> <a href="https://tantajobs.com/research/quant-agent-reality-benchmark-2026">QuantAgent Reality Benchmark 2026 — tantajobs.com</a></li>
         <li><strong>Executive AI — Dubai &amp; UAE:</strong> <a href="https://tantajobs.com/en/executive-ai-dubai-uae">tantajobs.com/en/executive-ai-dubai-uae</a></li>
-        <li><strong>Executive AI — Qatar:</strong> <a href="https://tantajobs.com/en/executive-ai-qatar">tantajobs.com/en/executive-ai-qatar</a></li>
-        <li><strong>Executive AI — Saudi Arabia:</strong> <a href="https://tantajobs.com/en/executive-ai-saudi-arabia">tantajobs.com/en/executive-ai-saudi-arabia</a></li>
-        <li><strong>Executive AI — New Cairo &amp; Egypt:</strong> <a href="https://tantajobs.com/en/executive-ai-new-cairo">tantajobs.com/en/executive-ai-new-cairo</a></li>
+        <li><strong>Executive AI — Doha &amp; Qatar:</strong> <a href="https://tantajobs.com/en/executive-ai-doha-qatar">tantajobs.com/en/executive-ai-doha-qatar</a></li>
+        <li><strong>Executive AI — Riyadh &amp; Saudi Arabia:</strong> <a href="https://tantajobs.com/en/executive-ai-riyadh-saudi">tantajobs.com/en/executive-ai-riyadh-saudi</a></li>
+        <li><strong>Executive AI — New Cairo &amp; Egypt:</strong> <a href="https://tantajobs.com/en/executive-ai-new-cairo-egypt">tantajobs.com/en/executive-ai-new-cairo-egypt</a></li>
         <li><strong>Free Interactive AI Lessons:</strong> <a href="https://tantajobs.com/free-lessons">tantajobs.com/free-lessons</a></li>
         <li><strong>Learn AI Academy Tracks Guide (PDF):</strong> <a href="https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf">Learn-AI-Academy-Tracks-Guide.pdf</a></li>
+        <li><strong>RSS 2.0 Research Feed:</strong> <a href="https://tantajobs.com/feed.xml">tantajobs.com/feed.xml</a></li>
       </ul>
     </section>
 
     <section id="open-source-catalog">
-      <h2>Flagship MIT Open-Source AI Engineering Repositories</h2>
+      <h2>Flagship MIT Open-Source AI Engineering Repositories (31 Repos · 239/239 Pytest PASS)</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -699,6 +892,11 @@
             </tr>
           </thead>
           <tbody>
+            <tr>
+              <td><a href="https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench"><code>learnai-arabic-llm-token-tax-bench</code></a></td>
+              <td>Arabic NLP &amp; FinOps (MIT #31)</td>
+              <td>Official tiktoken v0.14.0 60-doc benchmark, 8.46&times; Python JSON trap, o200k Alef-Hamza ablation, zero-dep optimizer (95/95 Pytest PASS)</td>
+            </tr>
             <tr>
               <td><a href="https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench"><code>learnai-quant-agent-reality-bench</code></a></td>
               <td>Quant &amp; Agent Risk (MIT #30)</td>
@@ -765,8 +963,20 @@
     </section>
 
     <section id="citation">
-      <h2>Academic Citation (BibTeX) &amp; Verified Profiles</h2>
-      <pre>@misc{elghazaly2026quantagentbench,
+      <h2>Academic Citations (BibTeX) &amp; Verified Profiles</h2>
+      <pre>@software{elghazaly2026arabictokentax,
+  author       = {Elghazaly, Ibrahim},
+  title        = {{Arabic LLM Token Tax &amp; Enterprise Cost Benchmark 2026: Empirical cl100k_base &amp; o200k_base Measurements Across 60 Bilingual Enterprise Documents and a Zero-Dependency Production Optimizer}},
+  year         = {2026},
+  month        = dec,
+  version      = {1.0.0},
+  publisher    = {Learn AI Academy},
+  howpublished = {\url{https://tantajobs.com/research/arabic-llm-token-tax-benchmark-2026}},
+  url          = {https://github.com/madonamero8-ship-it/learnai-arabic-llm-token-tax-bench},
+  license      = {MIT}
+}
+
+@misc{elghazaly2026quantagentbench,
   author       = {Elghazaly, Ibrahim},
   title        = {{QuantAgent Reality Benchmark 2026: Why Naive LLM Trading and Prediction-Market Agents Fail Under Fees, Slippage, Look-Ahead Bias, and Regime Shifts — And How Deterministic Multi-Agent Risk Guardrails Fix It}},
   year         = {2026},
@@ -782,7 +992,7 @@
         <a href="https://github.com/madonamero8-ship-it">GitHub</a> ·
         <a href="https://dev.to/ibrahim_elghazaly_ai">DEV.to</a> ·
         <a href="https://x.com/aklelkawkab">X (@aklelkawkab)</a> ·
-        <a href="https://www.youtube.com/@LearnAIAcademyAr">YouTube (@LearnAi-Academy)</a>
+        <a href="https://www.youtube.com/@LearnAIAcademyAr">YouTube (@LearnAIAcademyAr)</a>
       </p>
     </section>
   </main>
